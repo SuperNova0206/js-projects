@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .add-buy-buttons button {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 2px solid #000;
+        }
+
+        .add-buy-buttons button:nth-child(2) {
+            background-color: #fda600;
+        }
+
+        .add-buy-buttons button:nth-child(1) {
+            background-color: #feff00;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="pro-card">
+        <p>Adults Plain Cotton T-shirt</p>
+        <p>Price: $7.99</p>
+        <div class="add-buy-buttons">
+            <button onclick="alert(`Added`);">Add to cart</button>
+            <button onclick="alert(`Loading . . .`);">Buy now</button >
+        </div>
+    </div>
+</body>
+</html>
